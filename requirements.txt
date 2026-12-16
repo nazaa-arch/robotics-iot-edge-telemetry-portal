@@ -1,0 +1,5 @@
+# Core package and CLI run with Python standard library only (zero pip installs).
+# Install these optional packages only when running the ASGI FastAPI adapter:
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.9.0
